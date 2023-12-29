@@ -1,8 +1,8 @@
 # Hierarchical CRUD
 
 This plugin contains:
-* [[Home#Hierarchical CRUD Menu]]
-* [[Home#Hierarchical CRUD Foreign Key DataList Filter]]
+* [[Hierarchical CRUD Menu|Home#Hierarchical CRUD Menu]]
+* [[Hierarchical CRUD Foreign Key DataList Filter|Home#Hierarchical CRUD Foreign Key DataList Filter]]
 
 ## Hierarchical CRUD Menu
 
