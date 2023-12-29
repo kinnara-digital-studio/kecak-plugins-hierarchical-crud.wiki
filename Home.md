@@ -1,5 +1,11 @@
 # Hierarchical CRUD
 
+This plugin contains:
+* [Hierarchical CRUD Menu](https://github.com/kinnara-digital-studio/kecak-plugins-hierarchical-crud/wiki#hierarchical-crud-menu)
+* [Hierarchical CRUD Foreign Key DataList Filter](https://github.com/kinnara-digital-studio/kecak-plugins-hierarchical-crud/wiki#hierarchical-crud-menu)
+
+## Hierarchical CRUD Menu
+
 ### Plugin Type
 
 Userview Menu
@@ -24,7 +30,12 @@ Shows tables in hierarchical structures. This plugin is using [Data Table](https
     * _Parent_ - Parent's dataList ID
     * _Readonly_ - Specify if the table is readonly
 
-### Version History
+## Hierarchical CRUD Foreign Key DataList Filter
+
+### Overview
+
+
+# Version History
 
 * Initial creation
 
