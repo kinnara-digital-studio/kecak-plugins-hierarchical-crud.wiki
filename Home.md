@@ -4,30 +4,25 @@
 Userview Menu
 
 ### Overview
-Shows tables in hierarchical structures.
+Shows tables in hierarchical structures. This plugin is using [Data Table](https://datatables.net/) library.
 
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-hierarchical-crud/assets/5206195/f7744ecf-d86c-4a74-8c9d-422750502363)
 
 ### Plugin Properties
-* _Custom ID_
-* _Label_
-* _Show Number of Rows In Menu_
+* _Custom ID_ - Custom ID
+* _Label_ - Menu label
+* _Show Number of Rows In Menu_ - Show number of rows in menu
 * _Tables_
-
-### Request
-
-##### Url
-`/web/json/plugin/com.kinnara.kecakplugins.mobileapi.mobileapproval.LoginApi/service`
-
-
-### [other detailed documentation such as pre-configuration, assumptions, etc.]
+    * _DataList_
+    * _Foreign Key Filter_ - Foreign key field to parent's dataList
+    * _Create Form_ - Create form ID
+    * _Edit Form_ - Edit form ID
+    * _Edit Form Button Label_ - Button label in edit form
+    * _Parent_ - Parent's dataList ID
+    * _Readonly_ - Specify if the table is readonly
 
 ### Version History
 
-*  **1.1.0**
-   * [Specify list of any changes here]
-
-*  **1.0.0**
-   * Initial creation
+* Initial creation
 
 
