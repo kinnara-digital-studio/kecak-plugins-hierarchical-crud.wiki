@@ -33,7 +33,7 @@ Shows tables in hierarchical structures. This plugin is using [Data Table](https
 ## Hierarchical CRUD Foreign Key DataList Filter
 
 ### Overview
-
+Configure in child's dataList builder to make data connection with parent's table
 
 # Version History
 
