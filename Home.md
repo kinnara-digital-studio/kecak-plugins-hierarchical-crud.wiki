@@ -4,7 +4,9 @@
 Userview Menu
 
 ### Overview
-[Brief documentation of the plugin, what does it do]
+Shows tables in hierarchical structures.
+
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-hierarchical-crud/assets/5206195/f7744ecf-d86c-4a74-8c9d-422750502363)
 
 ### Plugin Properties
 * _Custom ID_
